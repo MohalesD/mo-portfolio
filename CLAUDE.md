@@ -53,6 +53,10 @@ All portfolio content lives in `src/pages/Index.tsx`. Data constants (`NAV_ITEMS
 - **Supabase** — backend/database (requires env vars)
 - **@anthropic-ai/sdk** and **openai** packages are installed for AI integrations
 
+### CodePup plugins
+
+The Vite config includes CodePup-specific plugins (componentTagger, codepupPreview, codepupElementSelector, codepupSourceInjector). These support live component inspection in the CodePup environment and should not be removed.
+
 ### ESLint behavior
 
 - `no-unused-vars` and `no-explicit-any` are intentionally OFF
